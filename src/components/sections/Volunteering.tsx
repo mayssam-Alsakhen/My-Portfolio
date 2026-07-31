@@ -196,7 +196,7 @@ export default function VolunteeringSection() {
       id: 3,
       role: 'Researcher',
       organization: 'Life Sculptor',
-      period: 'May 2023 - Present',
+      period: 'May 2023 - Jul 2025',
       description: [
         'Conducted research on tech topics to prepare session content.',
         'Compiled and organized findings to be used by the teaching team for student sessions.',
@@ -210,7 +210,7 @@ export default function VolunteeringSection() {
       id: 4,
       role: 'Coordinator',
       organization: 'union islamic association',
-      period: 'Nov 2023 - Present',
+      period: 'Nov 2023 - Jul 2025',
       description: [
         'Facilitated communication between teams by distributing video transcripts to the relevant translation groups',
         'Ensured timely collection of translated materials to keep projects on schedule',
