@@ -25,9 +25,11 @@ const projectsData: Project[] = [
   {
     id: 2,
     title: "Nextask",
-    description: "A collaborative project management tool with multi-user support, task scheduling, and real-time progress tracking. It features secure role-based access, JWT authentication, PDF report generation, interactive charts, and a calendar view for efficient task organization.",
-    technologies: ["Next.js", "TailwindCSS", "JWT", "Recharts.js", "FullCalendar", "Laravel", "MySQL", "Dompdf"],
-    liveUrl: "https://github.com/mayssam-Alsakhen/NexTask_frontend",
+    description: `A full-stack project management platform built to help teams organize work with clarity and structure. Users can create projects, assign roles (admin/member) with granular permission controls — including safeguards so a project can never be left without an admin — and manage tasks through a drag-and-drop Kanban board. The dashboard surfaces what matters most: high-priority deadlines, unassigned tasks on projects you administer, overdue items, and an activity feed tracking project and task changes in real time.
+A dedicated calendar view lets users schedule tasks by date, while interactive charts (Recharts.js) visualize project and task progress at a glance. To speed up project planning, NEXTASK integrates Google's Gemini LLM to auto-generate relevant task suggestions from a project description — turning a few sentences into a structured task list in seconds.
+The application is fully deployed to production: the Next.js frontend on Vercel, a containerized Laravel API (Docker) on Render, and a managed MySQL database on Aiven, connected over an SSL-encrypted connection. Authentication is handled via JWT, and PDF project reports are generated with Dompdf.`,
+    technologies: ["Next.js", "TailwindCSS", "JWT", "Recharts.js", "FullCalendar", "Laravel", "MySQL", "Gemini AI", "Docker", "Vercel", "Render", "Aiven", "Dompdf"],
+    liveUrl: "https://nextask-m4orl2gx3-mayssamalsakhens-projects.vercel.app",
     githubUrl: "https://github.com/mayssam-Alsakhen/Nextask-backend",
   },
   {
@@ -148,7 +150,7 @@ export default function Projects() {
       {/* Content */}
       <div className="lg:pl-12 relative z-10 pl-0">
         <motion.div
-          className="text-center mb-16 flex flex-col items-center gap-2" 
+          className="text-center mb-16 flex flex-col items-center gap-2"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.4 }}
@@ -158,13 +160,13 @@ export default function Projects() {
             My Projects
           </h2>
           {/* Animated divider */}
-                    <motion.div
-                      initial={{ scaleX: 0 }}
-                      whileInView={{ scaleX: 1 }}
-                      transition={{ duration: 0.7, ease: "easeInOut" }}
-                      viewport={{ once: true }}
-                      className="w-36 h-1 bg-background rounded-full mb-4 origin-left relative z-10"
-                    />
+          <motion.div
+            initial={{ scaleX: 0 }}
+            whileInView={{ scaleX: 1 }}
+            transition={{ duration: 0.7, ease: "easeInOut" }}
+            viewport={{ once: true }}
+            className="w-36 h-1 bg-background rounded-full mb-4 origin-left relative z-10"
+          />
 
           <p className="text-lg max-w-2xl mx-auto text-background/90">
             A collection of applications and experiments that showcase my
