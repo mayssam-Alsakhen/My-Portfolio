@@ -39,7 +39,7 @@ const ExperienceSection = () => {
       period: "May 2022 - Jul 2022",
       description: [
         "Developed and maintained client websites and web applications",
-        "Optimized web performance resulting in 40% faster load times",
+        "Optimized web performance resulting in 30% faster load times",
         "Collaborated with designers to implement pixel-perfect UIs"
       ],
       skills: ["Next.js", "JavaScript", "Tailwind CSS"],

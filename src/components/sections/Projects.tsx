@@ -29,7 +29,7 @@ const projectsData: Project[] = [
 A dedicated calendar view lets users schedule tasks by date, while interactive charts (Recharts.js) visualize project and task progress at a glance. To speed up project planning, NEXTASK integrates Google's Gemini LLM to auto-generate relevant task suggestions from a project description — turning a few sentences into a structured task list in seconds.
 The application is fully deployed to production: the Next.js frontend on Vercel, a containerized Laravel API (Docker) on Render, and a managed MySQL database on Aiven, connected over an SSL-encrypted connection. Authentication is handled via JWT, and PDF project reports are generated with Dompdf.`,
     technologies: ["Next.js", "TailwindCSS", "JWT", "Recharts.js", "FullCalendar", "Laravel", "MySQL", "Gemini AI", "Docker", "Vercel", "Render", "Aiven", "Dompdf"],
-    liveUrl: "https://nextask-m4orl2gx3-mayssamalsakhens-projects.vercel.app",
+    liveUrl: "https://nextask-seven.vercel.app/",
     githubUrl: "https://github.com/mayssam-Alsakhen/Nextask-backend",
   },
   {
